@@ -1,47 +1,72 @@
-# 🔥 Front-end Developer | HTML, CSS, JavaScript, TypeScript, Next.js, React & React Native
+Desenvolvedor Full Stack | Foco em Back-end Java e Soluções Modernas
 
- - Sou apaixonado por tecnologia e programação — iniciei minha trajetória em 2020, com experiência sólida em suporte técnico e infraestrutura, e hoje foco minha carreira em desenvolvimento front-end, criando interfaces funcionais, responsivas e bem estruturadas.
- - Atuo há mais de **3 anos** solucionando problemas em ambientes reais (hardware, software e rede), o que me trouxe uma visão prática sobre estabilidade, performance e suporte ao usuário. Paralelamente, venho me especializando em desenvolvimento web e mobile, com formação em **HTML, CSS, JavaScript, TypeScript, React e React Native**, além de práticas modernas de desenvolvimento.
- - Tenho facilidade em colaborar com equipes multidisciplinares, comunicar ideias técnicas com clareza e manter autonomia em ambientes de aprendizado contínuo. Meu foco está sempre em três pilares essenciais: **Entrega de valor, qualidade de código e evolução constante**.
+Atuação focada no projeto e construção de ecossistemas web integrais, combinando arquitetura back-end com Java a ecossistemas front-end avançados via React, Next.js, JavaScript e TypeScript. Compromisso com a entrega de ecossistemas de alta disponibilidade, escaláveis e alinhados às melhores práticas de engenharia de software.
 
----
+Carreira iniciada na área da tecnologia em 2020, atuando como operacional de suporte, consolidando uma forte bagagem em infraestrutura e resolução de incidentes complexos. Comecei a migrar para a área de desenvolvedor em 2025. Em 2026 entrei como aluno para a Residência Full Stack 5.0 do instituto Eldorado em parceria com a Petrobrás, partindo do desenvolvimento de interfaces até a expansão completa para sistemas e serviços em Java.
 
-## 📌 Competências Técnicas
+Perfil analítico com rápida curva de aprendizagem, dinamismo em equipe e foco consistente na criação de produtos tecnológicos funcionais que entregam valor real aos usuários.
 
-### **Front-end**
-- Next.js  
-- HTML5  
-- CSS3  
-- JavaScript ES6+  
-- TypeScript  
-- React.js (Hooks, Context API)  
-- React Native  
-- Consumo de APIs REST  
-- Responsividade e boas práticas de UI/UX  
 
-### **Back-end (bases)**
-- Node.js  
-- Noções de APIs, rotas, integração e arquitetura básica  
+📌 Competências Técnicas 
 
-### **Infra & Suporte (background técnico)**
-- Manutenção de hardware  
-- Instalação e configuração de softwares  
-- Diagnóstico de rede  
-- Suporte presencial e remoto  
+Front-end: 
 
----
+- Next.JS  
 
-## 🎓 Formação
-- **CST em Programação de Jogos Digitais – UNIASSELVI** (em andamento)  
-- **CST em Tecnologia da Informação – Universidade La Salle**
+- HTML5 
 
----
+- CSS3 
 
-## 🌎 Idiomas
-- **Inglês Fluente**  
-- **Português Nativo**  
+- JavaScript ES6+
 
----
+- TypeScript 
 
-## 🔗 LinkedIn
-👉 [https://www.linkedin.com/in/adriano-piva-84b3432ba](https://www.linkedin.com/in/adrianopiva/)
+- React.js (Hooks, Context API)
+
+- Consumo de APIs REST 
+
+- Responsividade e boas práticas de UI/UX
+  
+
+ Back-end (bases):
+
+- Node.js 
+
+- Noções de APIs, rotas, integração e arquitetura básica
+
+- Java, Springboot
+  
+
+Infra & Suporte (background técnico): 
+
+- Manutenção de hardware 
+
+- Instalação e configuração de softwares 
+
+- Diagnóstico de rede 
+
+- Suporte presencial e remoto
+  
+
+Formação: 
+
+- CST em Programação de Jogos Digitais – UNIASSELVI (em andamento) 
+
+- CST em Analise e desenvolvimento de sistemas – Universidade La Salle
+
+- Residência Full Stack 5.0 - Instituto Eldorado em parceria com Petrobrás
+  
+
+Idiomas:  
+
+- Inglês B2
+
+- Português nativo
+
+
+
+GitHub: https://github.com/AdrianoPiva
+
+Email: adrianopconstante@gmail.com
+
+https://www.linkedin.com/in/adrianopiva/
